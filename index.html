@@ -194,6 +194,113 @@ localStorage.removeItem('vx_session');
 updateAccount();
 }
 updateAccount();
-</script></body>
+</script>
+<!-- VX_BUSINESS -->
+<section class="container" id="pesanan">
+<h2 style="color:#00e5ff">VIRGO EXEE BUSINESS</h2>
+
+<div class="card">
+<h3>Website Creation</h3>
+<p>Jasa pembuatan website untuk bisnis.</p>
+<button onclick="vxOrder('Pembuatan Website')">Pesan Sekarang</button>
+</div>
+
+<div class="card">
+<h3>Digital Products</h3>
+<p>Produk digital dan template.</p>
+<button onclick="vxOrder('Produk Digital')">Pesan Sekarang</button>
+</div>
+
+<div class="card">
+<h3>Digital Consultation</h3>
+<p>Konsultasi bisnis digital.</p>
+<button onclick="vxOrder('Konsultasi Digital')">Pesan Sekarang</button>
+</div>
+</section>
+
+<script>
+function vxOrder(service) {
+const phone = '6281398580447';
+const message = 'Halo VIRGO EXEE, saya ingin memesan ' + service;
+window.open('https://wa.me/' + phone + '?text=' + encodeURIComponent(message), '_blank');
+}
+</script>
+
+
+<!-- VX_STORE -->
+<section id="toko" style="padding:35px 18px;background:#0d1728;color:white;text-align:center">
+<h2 style="font-size:28px;color:#35d9ff">TOKO DIGITAL VIRGO EXEE</h2>
+<p>Solusi digital untuk bisnis dan kreativitasmu.</p>
+<div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;max-width:1000px;margin:25px auto">
+<div style="background:#17263c;padding:22px;border-radius:14px">
+<h3>Landing Page</h3><p>Website promosi sederhana.</p><h2>Rp150.000</h2>
+<button onclick="vxOrder('Landing page - Rp150.000')" style="padding:12px;background:#20c9e8;border:0;border-radius:8px">Pesan Sekarang</button>
+</div>
+<div style="background:#17263c;padding:22px;border-radius:14px">
+<h3>Website Bisnis</h3><p>Website profil usaha profesional.</p><h2>Rp300.000</h2>
+<button onclick="vxOrder('Website profil bisnis - Rp300.000')" style="padding:12px;background:#20c9e8;border:0;border-radius:8px">Pesan Sekarang</button>
+</div>
+<div style="background:#17263c;padding:22px;border-radius:14px">
+<h3>Website Katalog</h3><p>Menampilkan produk dan layanan.</p><h2>Rp450.000</h2>
+<button onclick="vxOrder('Website katalog - Rp450.000')" style="padding:12px;background:#20c9e8;border:0;border-radius:8px">Pesan Sekarang</button>
+</div>
+<div style="background:#17263c;padding:22px;border-radius:14px">
+<h3>Template Website</h3><p>Template siap dikembangkan.</p><h2>Mulai Rp25.000</h2>
+<button onclick="vxOrder('Template website')" style="padding:12px;background:#20c9e8;border:0;border-radius:8px">Pesan Sekarang</button>
+</div>
+<div style="background:#17263c;padding:22px;border-radius:14px">
+<h3>Ebook Digital</h3><p>Produk pengetahuan digital.</p><h2>Mulai Rp15.000</h2>
+<button onclick="vxOrder('Ebook digital')" style="padding:12px;background:#20c9e8;border:0;border-radius:8px">Pesan Sekarang</button>
+</div>
+<div style="background:#17263c;padding:22px;border-radius:14px">
+<h3>Konsultasi Digital</h3><p>Konsultasi selama 30 menit.</p><h2>Rp30.000</h2>
+<button onclick="vxOrder('Konsultasi digital 30 menit - Rp30.000')" style="padding:12px;background:#20c9e8;border:0;border-radius:8px">Pesan Sekarang</button>
+</div>
+</div>
+<p style="font-size:12px;color:#aab8cc">Harga perkenalan. Domain, hosting, dan biaya pihak ketiga belum termasuk.</p>
+</section>
+<script>
+function vxOrder(service){
+ const message = "Halo VIRGO EXEE, saya tertarik memesan: " + service;
+ window.open("https://wa.me/6281398580447?text=" + encodeURIComponent(message), "_blank");
+}
+</script>
+
+
+<style>
+.order-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:15px}
+.order-btn{display:inline-block;background:#00d9a0;color:#06111c;padding:12px 18px;border-radius:8px;text-decoration:none;font-weight:bold;margin-top:12px}
+</style>
+<section class="container" id="pesanan">
+<h2 style="color:#00e5ff">VIRGO EXEE BUSINESS</h2>
+<p>Pilih layanan digital yang kamu butuhkan.</p>
+<div class="order-grid">
+<div class="card">
+<h3>Website Creation</h3>
+<p>Pembuatan website untuk bisnis dan usaha.</p>
+<a class="order-btn" href="#" onclick="vxOrder('Pembuatan Website');return false">Pesan Sekarang</a>
+</div>
+<div class="card">
+<h3>Digital Products</h3>
+<p>Produk digital dan template.</p>
+<a class="order-btn" href="#" onclick="vxOrder('Produk Digital');return false">Pesan Sekarang</a>
+</div>
+<div class="card">
+<h3>Digital Consultation</h3>
+<p>Konsultasi ide dan pengembangan bisnis digital.</p>
+<a class="order-btn" href="#" onclick="vxOrder('Konsultasi Digital');return false">Pesan Sekarang</a>
+</div>
+</div>
+</section>
+<script>
+/* VX_WHATSAPP_ORDER */
+function vxOrder(service){
+const phone='6281398580447';
+const message='Halo VIRGO EXEE, saya ingin bertanya tentang layanan: '+service+'. Mohon informasi harga dan detailnya.';
+window.open('https://wa.me/'+phone+'?text='+encodeURIComponent(message),'_blank');
+}
+</script>
+
+</body>
 </html>
 
