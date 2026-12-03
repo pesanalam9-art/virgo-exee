@@ -1,170 +1,199 @@
-<!DOCTYPE html>
-<html lang="id">
+<!DOCTYPE html><html lang="id">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VIRGO EXEE</title>
+<title>VIRGO EXEE | Digital Platform</title>
 <style>
 *{box-sizing:border-box}
 body{
 margin:0;
-background:#080d18;
+background:#070b16;
 color:white;
 font-family:Arial,sans-serif;
 }
 header{
-padding:25px;
+padding:22px;
 text-align:center;
-background:#111b30;
+background:#101a30;
+border-bottom:1px solid #263958;
 }
 header h1{
+margin:0;
 color:#00e5ff;
 letter-spacing:5px;
 }
-.hero{
-text-align:center;
-padding:65px 20px;
-background:linear-gradient(135deg,#101a30,#07101f);
+header p{color:#91a5c4;font-size:12px}
+nav{
+display:flex;
+justify-content:center;
+gap:10px;
+flex-wrap:wrap;
+padding:15px;
+background:#0d1425;
 }
-.hero h2{font-size:30px}
-.hero p{color:#b8c5d9;line-height:1.7}
-button{
+nav button,.btn{
 background:#00d9ff;
 color:#06111c;
 border:0;
-padding:13px 25px;
+padding:12px 17px;
 border-radius:8px;
 font-weight:bold;
-margin-top:15px;
+cursor:pointer;
 }
-.container{
-padding:25px 18px;
-max-width:800px;
-margin:auto;
+nav button{background:#172943;color:white}
+nav button:hover{background:#00d9ff;color:#06111c}
+.hero{
+text-align:center;
+padding:55px 20px;
+background:linear-gradient(135deg,#101d38,#080d19);
 }
+.hero h2{font-size:30px}
+.hero p{color:#b8c5d9;line-height:1.7}
+.container{padding:20px;max-width:850px;margin:auto}
 .card{
 background:#111b30;
 padding:22px;
-border-radius:12px;
-margin:18px 0;
-border:1px solid #24344e;
+border-radius:14px;
+margin:16px 0;
+border:1px solid #263958;
 }
 .card h3{color:#00e5ff}
-input,select{
+input{
 width:100%;
 padding:13px;
-margin:10px 0;
+margin:9px 0;
 border-radius:7px;
-border:0;
+border:1px solid #34445e;
+background:#080f1e;
+color:white;
 }
-.result{
-background:#080d18;
-padding:15px;
-margin-top:15px;
-border-radius:8px;
-line-height:1.6;
-overflow-wrap:anywhere;
+button{cursor:pointer}
+.page{display:none}
+.page.active{display:block}
+.grid{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(140px,1fr));
+gap:12px;
 }
+.box{
+background:#172943;
+padding:20px 10px;
+border-radius:12px;
+text-align:center;
+}
+.box strong{display:block;color:#00e5ff;font-size:20px}
+.small{color:#91a5c4;font-size:13px}
 footer{
 text-align:center;
 padding:25px;
-background:#111b30;
-color:#9aabc2;
+color:#71829c;
+border-top:1px solid #263958;
 }
 </style>
 </head>
-<body>
-
-<header>
+<body><header>
 <h1>VIRGO EXEE</h1>
-<p>Digital Innovation & Technology</p>
-</header>
-
-<section class="hero">
+<p>YOUR DIGITAL FUTURE STARTS HERE</p>
+</header><nav>
+<button onclick="showPage('home')">HOME</button>
+<button onclick="showPage('services')">LAYANAN</button>
+<button onclick="showPage('account')">AKUN</button>
+<button onclick="showPage('referral')">REFERRAL</button>
+</nav><section id="home" class="page active">
+<div class="hero">
 <h2>WELCOME TO VIRGO EXEE</h2>
-<p>Explore creativity, technology and digital opportunities.</p>
-<button onclick="document.getElementById('layanan').scrollIntoView({behavior:'smooth'})">
-EXPLORE NOW
-</button>
-</section>
-
-<div class="container" id="layanan">
-
-<h2>OUR DIGITAL TOOLS</h2>
-
+<p>Platform digital untuk membangun peluang, kreativitas, dan penghasilan melalui internet.</p>
+<button class="btn" onclick="showPage('account')">MULAI SEKARANG</button>
+</div>
+<div class="container">
 <div class="card">
-<h3>01. AI PROMPT GENERATOR</h3>
-<input id="subject" placeholder="Masukkan objek foto">
-<select id="style">
-<option>Ultra realistic photography</option>
-<option>Cinematic photography</option>
-<option>Old money aesthetic</option>
-<option>Street photography</option>
-</select>
-<button onclick="makePrompt()">GENERATE PROMPT</button>
-<div class="result" id="promptResult">Hasil prompt muncul di sini.</div>
-<button onclick="copyResult('promptResult')">COPY PROMPT</button>
+<h3>Digital Platform</h3>
+<p>Selamat datang di VIRGO EXEE. Temukan layanan digital dan peluang baru dalam satu tempat.</p>
 </div>
-
+<div class="grid">
+<div class="box"><strong>01</strong><span>Digital Service</span></div>
+<div class="box"><strong>02</strong><span>Creative Hub</span></div>
+<div class="box"><strong>03</strong><span>Online Business</span></div>
+</div>
+</div>
+</section><section id="services" class="page">
+<div class="container">
+<h2>Layanan Digital</h2>
 <div class="card">
-<h3>02. CAPTION GENERATOR</h3>
-<input id="topic" placeholder="Masukkan topik caption">
-<button onclick="makeCaption()">GENERATE CAPTION</button>
-<div class="result" id="captionResult">Hasil caption muncul di sini.</div>
-<button onclick="copyResult('captionResult')">COPY CAPTION</button>
+<h3>Digital Creator</h3>
+<p>Mengembangkan konten dan kreativitas digital.</p>
 </div>
-
 <div class="card">
-<h3>03. DIGITAL MARKET</h3>
-<p>Template, ebook dan produk digital.</p>
-<p>COMING SOON</p>
+<h3>Online Business</h3>
+<p>Informasi dan pengembangan bisnis online.</p>
 </div>
-
 <div class="card">
-<h3>04. DIGITAL SERVICES</h3>
-<p>Jasa pembuatan website, desain logo dan konten digital.</p>
+<h3>Digital Marketplace</h3>
+<p>Ruang untuk layanan dan produk digital.</p>
 </div>
-
+</div>
+</section><section id="account" class="page">
+<div class="container">
+<h2>Member Account</h2>
+<div class="card" id="loginBox">
+<h3>Login / Register</h3>
+<input id="username" placeholder="Nama pengguna">
+<input id="password" type="password" placeholder="Kata sandi">
+<button class="btn" onclick="register()">Daftar Akun</button>
+<button class="btn" onclick="login()">Login</button>
+<p class="small">Demo lokal: akun hanya tersimpan di browser perangkat ini. Jangan gunakan kata sandi penting.</p>
+</div>
+<div class="card" id="profileBox" style="display:none">
+<h3>Dashboard Pengguna</h3>
+<p id="welcome"></p>
+<p>Status: <span style="color:#00e5ff">Member</span></p>
+<button class="btn" onclick="logout()">Logout</button>
+</div>
+</div>
+</section><section id="referral" class="page">
+<div class="container">
+<h2>Referral Program</h2>
 <div class="card">
-<h3>05. ABOUT VIRGO EXEE</h3>
-<p>VIRGO EXEE adalah platform teknologi dan kreativitas digital.</p>
+<h3>Undang Teman</h3>
+<p>Program referral masih dalam tahap pengembangan.</p>
+<p class="small">Belum ada komisi atau pembayaran aktif.</p>
 </div>
-
 </div>
-
-<footer>
+</section><footer>
 <p>© 2026 VIRGO EXEE</p>
-<p>Digital Innovation & Technology</p>
-</footer>
-
-<script>
-function makePrompt(){
-let subject=document.getElementById('subject').value.trim();
-let style=document.getElementById('style').value;
-if(!subject){alert('Masukkan objek terlebih dahulu!');return;}
-document.getElementById('promptResult').innerText=
-'Create an ultra realistic photograph of '+subject+
-', '+style+', natural lighting, professional photography, realistic details, 4K quality.';
+<p>INNOVATION • DIGITAL • FUTURE</p>
+</footer><script>
+function showPage(id){
+document.querySelectorAll('.page').forEach(p=>p.classList.remove('active'));
+document.getElementById(id).classList.add('active');
 }
-
-function makeCaption(){
-let topic=document.getElementById('topic').value.trim();
-if(!topic){alert('Masukkan topik terlebih dahulu!');return;}
-document.getElementById('captionResult').innerText=
-topic+'. Terus berkembang, terus belajar, dan jangan berhenti mengejar impianmu. Keep growing and never stop chasing your dreams.';
+function register(){
+let u=document.getElementById('username').value.trim();
+let p=document.getElementById('password').value;
+if(!u||!p){alert('Isi nama pengguna dan kata sandi');return}
+if(localStorage.getItem('vx_'+u)){alert('Nama pengguna sudah digunakan');return}
+localStorage.setItem('vx_'+u,p);
+alert('Pendaftaran demo berhasil. Silakan login.');
 }
-
-function copyResult(id){
-let text=document.getElementById(id).innerText;
-if(navigator.clipboard){
-navigator.clipboard.writeText(text)
-.then(()=>alert('Berhasil disalin!'))
-.catch(()=>alert('Silakan salin secara manual.'));
-}else{
-alert('Silakan salin teks secara manual.');
+function login(){
+let u=document.getElementById('username').value.trim();
+let p=document.getElementById('password').value;
+if(localStorage.getItem('vx_'+u)===p && u){
+localStorage.setItem('vx_session',u);
+updateAccount();
+}else{alert('Nama pengguna atau kata sandi salah')}
 }
+function updateAccount(){
+let u=localStorage.getItem('vx_session');
+document.getElementById('loginBox').style.display=u?'none':'block';
+document.getElementById('profileBox').style.display=u?'block':'none';
+document.getElementById('welcome').textContent=u?'Selamat datang, '+u+'!':'';
 }
-</script>
-
-</body>
+function logout(){
+localStorage.removeItem('vx_session');
+updateAccount();
+}
+updateAccount();
+</script></body>
 </html>
+
